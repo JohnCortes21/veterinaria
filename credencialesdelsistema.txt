@@ -1,0 +1,57 @@
+==============================================================
+ VETCARE - SISTEMA DE GESTION VETERINARIA
+ CREDENCIALES DEL SISTEMA
+==============================================================
+ GUARDE ESTE ARCHIVO EN UN LUGAR SEGURO. CAMBIE LAS CLAVES
+ AL INSTALAR EL SISTEMA EN PRODUCCION.
+
+1) ACCESO AL SISTEMA (aplicacion web)
+--------------------------------------------------------------
+ URL local ........ http://localhost/sys_veterinaria/
+ Instalador ....... http://localhost/sys_veterinaria/install.php
+                    (borrelo al terminar la instalacion)
+
+ ADMINISTRADOR (acceso total)
+   Usuario ....... admin
+   Contrasena .... admin123
+
+ USUARIOS DE DEMOSTRACION (solo si marco "datos de demostracion")
+   camila ....... Dra. Camila Rojas  - Veterinario - clave: vet123
+   martin ....... Dr. Martin Salazar - Veterinario - clave: vet123
+   recepcion .... Lucia Paredes      - Recepcion   - clave: vet123
+
+ Roles: admin (todo, incluye Usuarios, Configuracion, Auditoria,
+ Copia de seguridad, Asistente IA y Chat IA), veterinario,
+ recepcion y cajero.
+
+2) BASE DE DATOS MySQL (servidor local - Laragon / XAMPP)
+--------------------------------------------------------------
+ Servidor ........ localhost
+ Puerto .......... 3306
+ Usuario ......... root
+ Contrasena ...... (vacia)
+ Base de datos ... sys_veterinaria  (la crea install.php)
+ Archivo de configuracion: config/config.php
+
+3) BASE DE DATOS EN HOSTING (completar con sus datos)
+--------------------------------------------------------------
+ Servidor ........ localhost
+ Base de datos ... ______________  (ej. u123456789_vet)
+ Usuario ......... ______________  (ej. u123456789_admin)
+ Contrasena ...... ______________
+ Dominio ......... https://______________
+
+4) ASISTENTE IA / CHAT IA (opcional, solo administrador)
+--------------------------------------------------------------
+ Clave gratuita de Gemini: https://aistudio.google.com/apikey
+ Se pega en Asistente IA > Activar. Se guarda cifrada.
+
+5) RECOMENDACIONES DE SEGURIDAD
+--------------------------------------------------------------
+ - Cambie la contrasena de admin en Perfil apenas ingrese.
+ - Elimine los usuarios de demostracion o cambie su clave.
+ - En hosting use una contrasena de MySQL larga y unica.
+ - Borre install.php despues de instalar.
+ - Haga copias de seguridad semanales (Administracion >
+   Copia de seguridad) y guardelas fuera del servidor.
+==============================================================
